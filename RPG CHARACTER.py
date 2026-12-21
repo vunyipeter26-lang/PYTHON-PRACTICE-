@@ -10,6 +10,12 @@ def create_character(name,strength,intelligence, charisma):
         return 'The character is too long'
     if ' ' in name:
         return 'The character name should not contain spaces'
+ 
 
     stats = [strength,intelligence,charisma]
+    if not all(isinstance(stat,int) for stat in stats):
+        return 'All stats should be integers'
+    if any(stat < 1 for stat in stats):
+        return 'All stats should be no less than 1'
+        
        
