@@ -18,7 +18,7 @@ def create_character(name,strength,intelligence, charisma):
     if any(stat < 1 for stat in stats):
         return 'All stats should be no less than 1'
      if any(stat > 4 for stat in stats):
-         return 'All stats should be no more than 4'
+        return 'All stats should be no more than 4'
      if sum(stats) != 7:
-         return 'The character should start with 7 points'
+        return 'The character should start with 7 points'
        
