@@ -1,2 +1,1 @@
 def caesar():
-    alphabet = 'abcdefghijklmnopqrstuvwxyz'
