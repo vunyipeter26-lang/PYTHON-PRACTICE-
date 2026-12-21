@@ -22,3 +22,6 @@ def create_character(name,strength,intelligence, charisma):
      if sum(stats) != 7:
         return 'The character should start with 7 points'
        
+
+     str_line = f'STR {full_dot*strength}{empty_dot*(10-strength)}
+        
