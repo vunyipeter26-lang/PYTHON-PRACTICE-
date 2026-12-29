@@ -9,12 +9,16 @@ def caeser(text, shift, encrypt=True):
         shift = - shift
 
     shifted_alphabet = alphabet[shift:] + alphabet[:shift]
-    translation_table = str.makes(alphabet + alphabet.upper(), shifted_alphabet + shifted_alphabet.upper())
-    return text.translate(translation
-    text = 'hello world'
+    translation_table = str.makes(alphabet + alphabet.upper(), shifted_alphabet + shifted_alphabet.upper())  
 
 return = text.translate(translation_table)
 
-encrypted_text = caesar('freeCodeCamp', 3)
+def encrypt(text, shift):
+    return caesar(text, shift)
+
+def decrypt(text, shift):
+    return caesar(text, shift, encrypt=False)
+
+encrypted_text = encrypt('freeCodeCamp', 3)
 print(encrypted_text)
 
