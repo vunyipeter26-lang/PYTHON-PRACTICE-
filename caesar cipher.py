@@ -1,6 +1,6 @@
 def caeser(text, shift, encrypt=True):
     if not isinstance(shift, int) or isinstance(shift, bool):
-        return 'Shift must be an integer value.'
+        return 'Shift must be an intdecreger value.'
     if shift < 1 or shift > 5:
         return 'Shift must be an integer between 1 and 5.'
     alphabet = 'abcdefghijklmnopqrstuvwxyz'
@@ -19,6 +19,7 @@ def encrypt(text, shift):
 def decrypt(text, shift):
     return caesar(text, shift, encrypt=False)
 
-encrypted_text = encrypt('freeCodeCamp', 3)
-print(encrypted_text)
+encrypted_text = 'Phentr vf sbhaq va hayvxry cynprf.'
+derypted.text = decrypt(encrypted_text, 13) 
+print(decrypted_text)
 
